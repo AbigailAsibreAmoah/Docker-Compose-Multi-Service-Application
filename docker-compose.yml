@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    container_name: frontend-service
+    
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    container_name: backend-service
